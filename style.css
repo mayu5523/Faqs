@@ -1,0 +1,35 @@
+body
+{
+  font-family: cursive;
+  margin: 20px;
+}
+
+h2
+{
+  margin-bottom: 20px;
+  color: #121212;
+}
+
+.faq-item 
+{
+  border: 1px solid #0ac1f4;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.faq-question 
+{
+  background: #d8f1f9;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.faq-answer 
+{
+  display: none;
+  padding: 10px;
+  background: #fff;
+}
+
+
